@@ -1,1 +1,3 @@
 username,pekerjaan,file,bukti commit/hasil uji
+2343025,Menghubungkan repo ke Cloudflare Pages dan menerbitkan website,Pengaturan di dashboard Cloudflare (branch main; output public),Deployment sukses; URL https://ka-k07-gedagedi.pages.dev/
+2343025,Mencatat nama proyek dan URL produksi di README,README.md,commit af79d8d
