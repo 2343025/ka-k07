@@ -1,0 +1,32 @@
+:root{--ink:#14122b;--indigo:#2b1b5e;--paper:#fff8ec;--pink:#ff7eb6;--amber:#ffb547;--red:#ff5a6e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--indigo);color:var(--ink);font:17px/1.65 "Trebuchet MS","Segoe UI",system-ui,sans-serif}
+img{max-width:100%;height:auto;display:block}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.nav{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;padding:10px 20px;background:var(--ink);border-bottom:4px solid var(--pink)}
+.nav strong{color:var(--amber);margin-right:auto;font-size:1.05rem}
+.nav a{color:var(--paper);text-decoration:none;padding:4px 10px;border-radius:4px}
+.nav a:hover{background:var(--pink);color:var(--ink)}
+main{max-width:1000px;margin:0 auto;padding:28px 16px 40px}
+.panel{background:var(--paper);border:4px solid var(--ink);box-shadow:8px 8px 0 var(--pink);margin:0 0 36px;padding:28px}
+h1,h2,h3{line-height:1.15;margin:0 0 12px;font-family:Impact,"Arial Black",sans-serif;font-weight:400;letter-spacing:.02em}
+h1{font-size:clamp(2.2rem,7vw,4rem)}
+h2{font-size:2rem;display:inline-block;background:var(--ink);color:var(--amber);padding:4px 16px;transform:rotate(-1.2deg);margin-bottom:20px}
+.hero{display:grid;grid-template-columns:1fr 1.1fr;gap:24px;align-items:center}
+.meta{list-style:none;padding:0;margin:16px 0}
+.meta li{padding:4px 0;border-bottom:2px dashed var(--ink)}
+.hero img,.photo img{border:4px solid var(--ink)}
+.bubble{display:inline-block;position:relative;background:var(--amber);color:var(--ink);border:4px solid var(--ink);border-radius:30px;padding:10px 26px;font-weight:700;text-decoration:none;box-shadow:4px 4px 0 var(--ink)}
+.bubble::after{content:"";position:absolute;left:28px;bottom:-16px;border:8px solid transparent;border-top:12px solid var(--ink)}
+.bubble:hover{background:var(--pink)}
+.two{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;align-items:start}
+.agenda{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.agenda article{border:4px solid var(--ink);padding:16px;background:#fff}
+.agenda article:nth-child(odd){transform:rotate(-.6deg)}
+.agenda article:nth-child(even){transform:rotate(.6deg)}
+.jam{display:block;font:2rem Impact,"Arial Black",sans-serif;color:var(--red)}
+.note{font-size:.9rem;border-left:6px solid var(--pink);padding-left:12px;margin-top:20px}
+footer{text-align:center;color:var(--paper);padding:20px 16px 30px;font-size:.9rem}
+@media(max-width:720px){.hero,.two{grid-template-columns:1fr}.panel{padding:20px;box-shadow:5px 5px 0 var(--pink)}.nav strong{flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
