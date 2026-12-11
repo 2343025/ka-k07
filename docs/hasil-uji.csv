@@ -1,3 +1,4 @@
 ID uji,tanggal,perangkat/browser,harapan,hasil aktual,status,perbaikan,penguji
 U01,11-12-2026,Laptop/Chrome,URL dibuka tanpa login GitHub/Cloudflare,URL dapat dibuka tanpa GitHub/Cloudflare,Sukses,Tidak ada,Hadri
 U04,11-12-2026,Ponsel/Chrome,Navigasi menuju ke bagian yg benar,Navigasi berfungsi,Sukses,Tidak ada,Agung
+U05,11-12-2026,Ponsel/Chrome,Teks terbaca dan halaman tidak keluar layar,Teks dan halaman sudah sesuai,Sukses,Tidak ada,Kimi
