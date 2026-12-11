@@ -11,5 +11,5 @@ Wing-weeb,Melakukan pembaruan pada README.md,README.md,Commit 3628b73
 Wing-weeb,Melakukan update index.html,index.html,Commit 8bc0dab
 Wing-weeb,Melakukan update style.css,style.css,Commit c6a734d
 2343025,Melakukan pembaruan terkontrol: mengubah teks header situs lalu memverifikasi perubahan di URL publik,public/index.html,commit 89c8188; hasil uji U07 lulus (docs/hasil-uji.csv)
-2343025,Memulihkan header ke versi awal dengan git revert lalu memverifikasi di URL publik,public/index.html,commit pemulihan ec1d501 (revert 89c8188); hasil uji U08 lulus (docs/hasil-uji.csv)
+Wing-weeb,Memulihkan header ke versi awal dengan git revert lalu memverifikasi di URL publik,public/index.html,commit pemulihan ec1d501 (revert 89c8188); hasil uji U08 lulus (docs/hasil-uji.csv)
 qiandraparamitha-cpu,Melakukan uji U06,Website yg telah dihosting,Uji sukses
