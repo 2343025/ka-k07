@@ -1,70 +1,294 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sakura Nusa Fest 2027 - Festival Anime Kampus (Fiktif)</title>
-<meta name="description" content="Situs latihan tugas besar Komputasi Awan: festival anime kampus fiktif.">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="MANGAKU: tempat mencari rekomendasi manga lengkap dengan sinopsis singkat tanpa spoiler berat.">
+  <title>MANGAKU | Rekomendasi Manga</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav class="nav" aria-label="Menu utama">
-  <strong>Sakura Nusa Fest</strong>
-  <a href="#beranda">Beranda</a>
-  <a href="#tentang">Tentang</a>
-  <a href="#jadwal">Jadwal</a>
-  <a href="#penyelenggara">Penyelenggara</a>
-</nav>
-<main>
-  <section id="beranda" class="panel hero">
-    <div>
-      <h1>Sakura Nusa Fest 2027</h1>
-      <ul class="meta">
-        <li><strong>Tanggal:</strong> Sabtu, 20 Februari 2027</li>
-        <li><strong>Lokasi:</strong> Aula Sakura, Kampus Nusantara Fiktif</li>
-      </ul>
-      <p>Satu hari penuh untuk penggemar anime: pameran cosplay, kontes ilustrasi, dan nonton bareng film pilihan.</p>
-      <a class="bubble" href="#jadwal">Lihat jadwal</a>
-    </div>
-    <img src="images/poster-gerbang.svg" alt="Ilustrasi gerbang torii di bawah bulan purnama dengan kelopak sakura berjatuhan" width="800" height="500">
-  </section>
 
-  <section id="tentang" class="panel two">
-    <div>
-      <h2>Tentang</h2>
-      <p>Sakura Nusa Fest adalah acara kampus fiktif yang mempertemukan mahasiswa penyuka anime dan manga. Tujuannya menyediakan ruang berkumpul, berbagi karya, dan saling mengenal antarkomunitas di kampus.</p>
-      <p>Kegiatan meliputi pembukaan dan pameran karya, kontes cosplay serta ilustrasi, dan nonton bareng yang ditutup dengan sesi diskusi santai.</p>
-    </div>
-    <div class="photo"><img src="images/panggung-lampion.svg" alt="Ilustrasi panggung acara dengan lampion warna-warni dan sorotan lampu" width="800" height="500"></div>
-  </section>
+  <a class="skip" href="#beranda">Lewati ke konten</a>
 
-  <section id="jadwal" class="panel">
-    <h2>Jadwal</h2>
-    <div class="agenda">
-      <article>
-        <span class="jam"><span id="jampembukaan">09.00</span></span>
-        <h3>Pembukaan</h3>
-        <p>Sambutan panitia dan peresmian pameran karya.</p>
-      </article>
-      <article>
-        <span class="jam">11.00</span>
-        <h3>Kontes cosplay dan ilustrasi</h3>
-        <p>Peserta tampil di panggung utama dan karya dipajang di area pameran.</p>
-      </article>
-      <article>
-        <span class="jam">14.00</span>
-        <h3>Nonton bareng dan diskusi</h3>
-        <p>Pemutaran film pilihan panitia, lalu diskusi bersama.</p>
-      </article>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#beranda" class="brand">MANGAKU</a>
+      <nav class="site-nav">
+        <a href="#beranda">Beranda</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#manga">Manga</a>
+        <a href="#keunggulan">Keunggulan</a>
+        <a href="#team">Our Team</a>
+        <a href="#penyelenggara">Redaksi</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#kontak" class="nav-cta">Hubungi Kami</a>
     </div>
-  </section>
+  </header>
 
-  <section id="penyelenggara" class="panel">
-    <h2>Penyelenggara</h2>
-    <p><strong>Komunitas Anime Nusantara (fiktif)</strong><br>Kode kelompok: K07</p>
-    <p class="note">Situs ini hanya latihan tugas besar mata kuliah Komputasi Awan. Acara, lokasi, dan penyelenggara tidak nyata.</p>
-  </section>
-</main>
-<footer>Sakura Nusa Fest 2027 - situs latihan. Gambar dibuat sendiri (SVG orisinal).</footer>
+  <main>
+
+    <section id="beranda" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-media">
+          <video autoplay muted loop playsinline poster="images/hero.svg" aria-hidden="true">
+            <source src="videos/latar.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="hero-text">
+          <p class="eyebrow">Rekomendasi Manga</p>
+          <h1>Cari Manga Berikutnya yang Layak Kamu Baca.</h1>
+          <p class="lead">
+            Setiap halaman menyimpan dunia yang menunggu untuk dijelajahi.
+            MANGAKU hadir sebagai tempat pulang bagi para pencari cerita:
+            dari kisah yang membuat jantung berdebar sampai yang diam-diam
+            menghangatkan hati. Kami memilihnya satu per satu dan merangkumnya
+            tanpa membocorkan kejutan, agar setiap judul yang kamu buka terasa
+            seperti memang ditulis untukmu.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#manga">Lihat Rekomendasi</a>
+            <a class="btn btn-outline" href="#tentang">Tentang MANGAKU</a>
+          </div>
+          <dl class="stats">
+            <div><dt>4</dt><dd>Rekomendasi Pilihan</dd></div>
+            <div><dt>7</dt><dd>Anggota Tim</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang" class="section">
+      <div class="container split">
+        <div>
+          <h2>Tentang MANGAKU</h2>
+          <p>
+            Terlalu banyak manga, terlalu sedikit waktu. MANGAKU hadir sebagai
+            tempat mencari rekomendasi: setiap judul kami pilih sendiri, lalu
+            kami rangkum menjadi sinopsis singkat lengkap dengan nama pengarang
+            dan gambaran genrenya.
+          </p>
+          <p>
+            Kami tidak menyediakan bacaan. Tugas kami membantumu menemukan
+            judul yang cocok, lalu mengajakmu membacanya lewat penerbit dan
+            platform resmi untuk mendukung para pengarang.
+          </p>
+        </div>
+        <figure class="foto-bingkai">
+          <img id="foto-tentang" src="images/kegiatan.svg" alt="Ilustrasi rak buku dengan sampul berwarna-warni" width="600" height="400">
+        </figure>
+      </div>
+    </section>
+
+    <section id="manga" class="section section-alt">
+      <div class="container">
+        <h2>Rekomendasi Manga</h2>
+        <p class="note">Pilihan tim Geda Gedi untuk dibaca berikutnya.</p>
+        <div class="grid" id="daftar-manga"></div>
+      </div>
+    </section>
+
+    <section id="keunggulan" class="section">
+      <div class="container">
+        <h2>Kenapa MANGAKU?</h2>
+        <p class="note">Tiga hal yang kami jaga di setiap rekomendasi.</p>
+        <div class="fitur">
+          <article><span class="ikon">01</span><h3>Dipilih dengan Sengaja</h3><p>Setiap judul masuk daftar karena ada alasan jelas, bukan sekadar ikut tren.</p></article>
+          <article><span class="ikon">02</span><h3>Sinopsis Tanpa Spoiler Berat</h3><p>Cukup untuk membuatmu penasaran, tidak sampai merusak kejutan ceritanya.</p></article>
+          <article><span class="ikon">03</span><h3>Ringan Dibuka</h3><p>Tampilan responsif dan cepat dimuat, nyaman di ponsel maupun laptop.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="section section-alt">
+      <div class="container">
+        <h2>Our Team</h2>
+        <p class="note">Tujuh orang di balik MANGAKU.</p>
+        <div class="team" id="tim"></div>
+      </div>
+    </section>
+
+    <section id="penyelenggara" class="section redaksi-sec">
+      <div class="container">
+        <p class="eyebrow">Penyelenggara</p>
+        <h2>Dapur Redaksi MANGAKU</h2>
+        <p class="note">Tim yang memilih, menulis, dan merawat setiap rekomendasi.</p>
+        <div class="panel-grid">
+          <div class="panel panel-besar"><span class="label">Nama kelompok</span><strong>Geda Gedi</strong></div>
+          <div class="panel"><span class="label">Jumlah anggota</span><strong class="angka">7</strong><span class="unit">orang</span></div>
+          <div class="panel"><span class="label">Brand proyek</span><strong class="brand-panel">MANGAKU</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container faq-wrap">
+        <h2>Pertanyaan Umum</h2>
+        <details><summary>Apakah MANGAKU menyediakan bacaan manga?</summary><p>Tidak. MANGAKU hanya tempat mencari rekomendasi. Untuk membaca, gunakan penerbit atau platform resmi.</p></details>
+        <details><summary>Bagaimana judul dipilih?</summary><p>Dipilih bersama oleh tim Geda Gedi berdasarkan cerita yang menurut kami layak direkomendasikan.</p></details>
+        <details><summary>Seberapa sering katalog diperbarui?</summary><p>Kami menambahkan rekomendasi baru secara berkala, jadi sering-seringlah mampir.</p></details>
+        <details><summary>Siapa yang membuat situs ini?</summary><p>Kelompok Geda Gedi, tujuh anggota di balik brand MANGAKU.</p></details>
+      </div>
+    </section>
+
+    <section id="kontak" class="section section-alt">
+      <div class="container">
+        <h2>Hubungi Kami</h2>
+        <div class="kontak-box">
+          <p>Punya manga yang ingin direkomendasikan atau ada pertanyaan? Hubungi tim kami.</p>
+          <p><strong>Email:</strong> <a class="link-kontak" href="mailto:Mangaku123@gmail.com">Mangaku123@gmail.com</a></p>
+          <p><strong>Kelompok:</strong> Geda Gedi</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>MANGAKU · Geda Gedi · Hak cipta setiap manga milik pengarang dan penerbitnya.</p>
+    </div>
+  </footer>
+
+  <dialog id="detail" class="modal" aria-labelledby="detail-judul">
+    <div class="modal-box">
+      <button class="modal-close" type="button" aria-label="Tutup">&times;</button>
+      <div class="modal-grid">
+        <div class="cover" id="detail-cover"></div>
+        <div>
+          <h3 id="detail-judul"></h3>
+          <p class="penulis" id="detail-penulis"></p>
+          <h4>Sinopsis</h4>
+          <p id="detail-sinopsis"></p>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    // Gambar sampul: taruh di images/manga/<berkas>.jpg (atau .png / .webp)
+    const daftarManga = [
+      {
+        judul: "Takopi no Genzai",
+        penulis: "Taizan 5 · Shonen Jump+ (2021–2022), 2 volume",
+        berkas: "takopi-no-genzai",
+        warna: ["#1c2540", "#d4153b"],
+        sinopsis: "Drama psikologis dengan sentuhan fiksi ilmiah. Takopi, makhluk dari Happy Planet, turun ke Bumi untuk menyebarkan kebahagiaan. Ia bertemu Shizuka, siswi SD yang dihimpit perundungan dan masalah keluarga, lalu mencoba menolongnya dengan alat-alat ajaib. Niat baik ternyata tidak selalu berujung baik. Peringatan: memuat tema berat seperti perundungan dan kekerasan."
+      },
+      {
+        judul: "Shangri-La Frontier",
+        penulis: "Katarina (cerita) & Ryosuke Fuji (gambar) · Weekly Shonen Magazine",
+        berkas: "shangri-la-frontier",
+        warna: ["#151b2c", "#9b4dff"],
+        sinopsis: "Aksi petualangan fantasi dalam dunia game VR. Rakuro Hizutome gemar menamatkan game sampah, sampai ia mencoba Shangri-La Frontier, game kelas dewa dengan jutaan pemain. Sebagai Sunraku, ia membawa kebiasaan lamanya menembus game buruk untuk menaklukkan bos, dungeon, dan rahasia yang tak terduga."
+      },
+      {
+        judul: "Kage no Jitsuryokusha ni Naritakute!",
+        penulis: "Daisuke Aizawa (novel) & Anri Sakano (manga) · The Eminence in Shadow",
+        berkas: "kage-no-jitsuryokusha",
+        warna: ["#0a0c12", "#d4153b"],
+        sinopsis: "Aksi isekai bernuansa komedi. Cid ingin menjadi sosok kuat yang mengendalikan segalanya dari balik bayangan. Setelah bereinkarnasi di dunia lain, ia membentuk organisasi rahasia Shadow Garden dan mengarang kisah tentang kultus jahat, tanpa sadar bahwa ancaman itu ternyata nyata."
+      },
+      {
+        judul: "Yakusoku no Neverland",
+        penulis: "Kaiu Shirai (cerita) & Posuka Demizu (gambar) · Weekly Shonen Jump (2016–2020), 20 volume",
+        berkas: "yakusoku-no-neverland",
+        warna: ["#10141f", "#ff4d6d"],
+        sinopsis: "Thriller misteri dengan nuansa fantasi gelap. Emma, Norman, dan Ray tumbuh bahagia di panti asuhan Grace Field House bersama anak-anak lain. Suatu malam mereka menemukan kebenaran di balik kata \"adopsi\", dan mulai menyusun rencana untuk kabur sebelum terlambat."
+      }
+    ];
+
+    const grid = document.getElementById("daftar-manga");
+    const dialog = document.getElementById("detail");
+
+    // Isi sampul: warna + judul sebagai cadangan, gambar menimpa bila ada.
+    function isiCover(el, m) {
+      el.style.background = "linear-gradient(160deg," + m.warna[0] + "," + m.warna[1] + ")";
+      el.innerHTML = "";
+      const t = document.createElement("span");
+      t.textContent = m.judul;
+      el.appendChild(t);
+      const ext = [".jpg", ".png", ".webp"];
+      let i = 0;
+      const img = new Image();
+      img.alt = "Sampul " + m.judul;
+      img.className = "cover-img";
+      img.onload = function () { el.appendChild(img); };
+      img.onerror = function () { i++; if (i < ext.length) img.src = "images/manga/" + m.berkas + ext[i]; };
+      img.src = "images/manga/" + m.berkas + ext[0];
+    }
+
+    function bukaDetail(m) {
+      isiCover(document.getElementById("detail-cover"), m);
+      document.getElementById("detail-judul").textContent = m.judul;
+      document.getElementById("detail-penulis").textContent = m.penulis;
+      document.getElementById("detail-sinopsis").textContent = m.sinopsis;
+      dialog.showModal();
+    }
+
+    daftarManga.forEach(function (m) {
+      const kartu = document.createElement("article");
+      kartu.className = "kartu";
+      kartu.innerHTML =
+        '<div class="cover"></div>' +
+        '<div class="kartu-isi"><h3></h3><p class="penulis"></p>' +
+        '<button class="btn-detail" type="button">Lihat Detail</button></div>';
+      isiCover(kartu.querySelector(".cover"), m);
+      kartu.querySelector("h3").textContent = m.judul;
+      kartu.querySelector(".penulis").textContent = m.penulis;
+      kartu.querySelector(".btn-detail").addEventListener("click", function () { bukaDetail(m); });
+      grid.appendChild(kartu);
+    });
+
+    // Anggota tim: ganti nama dan deskripsi di sini setelah data lengkap.
+    const anggota = [
+      ["Nama Anggota 1", "Project Leader", "Mengkoordinasikan perencanaan dan pembagian tugas."],
+      ["Nama Anggota 2", "Frontend Developer", "Mengerjakan struktur HTML dan tampilan website."],
+      ["Nama Anggota 3", "UI/UX Designer", "Mengembangkan desain visual dan tata letak."],
+      ["Nama Anggota 4", "Documentation & Testing", "Mengelola dokumentasi dan pengujian website."],
+      ["Nama Anggota 5", "Content Writer", "Menyusun sinopsis dan teks rekomendasi."],
+      ["Nama Anggota 6", "Cloud Engineer", "Mengatur deployment dan hosting di cloud."],
+      ["Nama Anggota 7", "Quality Assurance", "Memeriksa tampilan dan fungsi di berbagai perangkat."]
+    ];
+    const tim = document.getElementById("tim");
+    anggota.forEach(function (a, i) {
+      const el = document.createElement("article");
+      el.className = "member";
+      el.innerHTML = '<div class="avatar">A' + (i + 1) + '</div><h3></h3><p class="role"></p><p></p>';
+      el.querySelector("h3").textContent = a[0];
+      el.querySelector(".role").textContent = a[1];
+      el.lastElementChild.textContent = a[2];
+      tim.appendChild(el);
+    });
+
+    // Foto kelompok: coba muat dari images/foto dan images/tim, cadangan tetap tampil bila belum ada.
+    function cobaFoto(base, sukses) {
+      const ext = [".jpg", ".jpeg", ".png", ".webp"];
+      let i = 0;
+      const t = new Image();
+      t.onload = function () { sukses(t.src); };
+      t.onerror = function () { i++; if (i < ext.length) t.src = base + ext[i]; };
+      t.src = base + ext[0];
+    }
+    cobaFoto("images/foto/tentang", function (src) {
+      const im = document.getElementById("foto-tentang");
+      im.src = src; im.alt = "Foto tim Geda Gedi";
+    });
+    tim.querySelectorAll(".avatar").forEach(function (av, i) {
+      cobaFoto("images/tim/anggota-" + (i + 1), function (src) {
+        const im = new Image();
+        im.src = src; im.alt = anggota[i][0];
+        av.appendChild(im);
+      });
+    });
+
+    dialog.querySelector(".modal-close").addEventListener("click", function () { dialog.close(); });
+    dialog.addEventListener("click", function (e) { if (e.target === dialog) dialog.close(); });
+  </script>
+
 </body>
 </html>
