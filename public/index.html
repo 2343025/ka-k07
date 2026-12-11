@@ -23,7 +23,7 @@
         <a href="#manga">Manga</a>
         <a href="#keunggulan">Keunggulan</a>
         <a href="#team">Our Team</a>
-        <a href="#penyelenggara">Redaksi</a>
+        <a href="#penyelenggara">Penyelenggara</a>
         <a href="#faq">FAQ</a>
       </nav>
       <a href="#kontak" class="nav-cta">Hubungi Kami</a>
@@ -56,7 +56,7 @@
           </div>
           <dl class="stats">
             <div><dt>4</dt><dd>Rekomendasi Pilihan</dd></div>
-            <div><dt>7</dt><dd>Anggota Tim</dd></div>
+            <div><dt>8</dt><dd>Anggota Tim</dd></div>
           </dl>
         </div>
       </div>
@@ -77,6 +77,12 @@
             judul yang cocok, lalu mengajakmu membacanya lewat penerbit dan
             platform resmi untuk mendukung para pengarang.
           </p>
+          <h3 class="sub">Cara kerja rekomendasi</h3>
+          <ol class="langkah">
+            <li><strong>Dipilih.</strong> Tim memilih judul yang menurut kami layak dibaca.</li>
+            <li><strong>Dirangkum.</strong> Kami menulis sinopsis singkat tanpa membocorkan kejutan.</li>
+            <li><strong>Dibaca resmi.</strong> Kamu membacanya lewat penerbit atau platform resmi.</li>
+          </ol>
         </div>
         <figure class="foto-bingkai">
           <img id="foto-tentang" src="images/kegiatan.svg" alt="Ilustrasi rak buku dengan sampul berwarna-warni" width="600" height="400">
@@ -107,19 +113,18 @@
     <section id="team" class="section section-alt">
       <div class="container">
         <h2>Our Team</h2>
-        <p class="note">Tujuh orang di balik MANGAKU.</p>
+        <p class="note">Delapan orang di balik MANGAKU.</p>
         <div class="team" id="tim"></div>
       </div>
     </section>
 
     <section id="penyelenggara" class="section redaksi-sec">
       <div class="container">
-        <p class="eyebrow">Penyelenggara</p>
-        <h2>Dapur Redaksi MANGAKU</h2>
+        <h2>Penyelenggara</h2>
         <p class="note">Tim yang memilih, menulis, dan merawat setiap rekomendasi.</p>
         <div class="panel-grid">
           <div class="panel panel-besar"><span class="label">Nama kelompok</span><strong>Geda Gedi</strong></div>
-          <div class="panel"><span class="label">Jumlah anggota</span><strong class="angka">7</strong><span class="unit">orang</span></div>
+          <div class="panel"><span class="label">Jumlah anggota</span><strong class="angka">8</strong><span class="unit">orang</span></div>
           <div class="panel"><span class="label">Brand proyek</span><strong class="brand-panel">MANGAKU</strong></div>
         </div>
       </div>
@@ -131,7 +136,7 @@
         <details><summary>Apakah MANGAKU menyediakan bacaan manga?</summary><p>Tidak. MANGAKU hanya tempat mencari rekomendasi. Untuk membaca, gunakan penerbit atau platform resmi.</p></details>
         <details><summary>Bagaimana judul dipilih?</summary><p>Dipilih bersama oleh tim Geda Gedi berdasarkan cerita yang menurut kami layak direkomendasikan.</p></details>
         <details><summary>Seberapa sering katalog diperbarui?</summary><p>Kami menambahkan rekomendasi baru secara berkala, jadi sering-seringlah mampir.</p></details>
-        <details><summary>Siapa yang membuat situs ini?</summary><p>Kelompok Geda Gedi, tujuh anggota di balik brand MANGAKU.</p></details>
+        <details><summary>Siapa yang membuat situs ini?</summary><p>Kelompok Geda Gedi, delapan anggota di balik brand MANGAKU.</p></details>
       </div>
     </section>
 
@@ -246,26 +251,27 @@
 
     // Anggota tim: ganti nama dan deskripsi di sini setelah data lengkap.
     const anggota = [
-      ["Nama Anggota 1", "Project Leader", "Mengkoordinasikan perencanaan dan pembagian tugas."],
-      ["Nama Anggota 2", "Frontend Developer", "Mengerjakan struktur HTML dan tampilan website."],
-      ["Nama Anggota 3", "UI/UX Designer", "Mengembangkan desain visual dan tata letak."],
-      ["Nama Anggota 4", "Documentation & Testing", "Mengelola dokumentasi dan pengujian website."],
-      ["Nama Anggota 5", "Content Writer", "Menyusun sinopsis dan teks rekomendasi."],
-      ["Nama Anggota 6", "Cloud Engineer", "Mengatur deployment dan hosting di cloud."],
-      ["Nama Anggota 7", "Quality Assurance", "Memeriksa tampilan dan fungsi di berbagai perangkat."]
+      ["Muhammad Hadri", "Tugas uji U01: Akses publik"],
+      ["Ivan Christoferd J.P", "Tugas uji U02: Isi halaman"],
+      ["Pintaka Arisna", "Tugas uji U03: Gambar"],
+      ["Agung Prasetyo", "Tugas uji U04: Navigasi"],
+      ["Kimi Rei Constantine", "Tugas uji U05: Tampilan ponsel"],
+      ["Delia Euclid Paramitha", "Tugas uji U06: Hosting jarak jauh"],
+      ["Gabriel Natanael", "Tugas uji U07: Pembaruan"],
+      ["Tio Andriano", "Tugas uji U08: Pemulihan"]
     ];
     const tim = document.getElementById("tim");
     anggota.forEach(function (a, i) {
       const el = document.createElement("article");
       el.className = "member";
-      el.innerHTML = '<div class="avatar">A' + (i + 1) + '</div><h3></h3><p class="role"></p><p></p>';
+      el.innerHTML = '<div class="avatar"></div><h3></h3><p class="role"></p>';
+      el.querySelector(".avatar").textContent = a[0].split(" ").slice(0, 2).map(function (w) { return w[0]; }).join("").toUpperCase();
       el.querySelector("h3").textContent = a[0];
       el.querySelector(".role").textContent = a[1];
-      el.lastElementChild.textContent = a[2];
       tim.appendChild(el);
     });
 
-    // Foto kelompok: coba muat dari images/foto dan images/tim, cadangan tetap tampil bila belum ada.
+    // Foto kelompok: coba muat dari images/foto, cadangan tetap tampil bila belum ada.
     function cobaFoto(base, sukses) {
       const ext = [".jpg", ".jpeg", ".png", ".webp"];
       let i = 0;
@@ -277,13 +283,6 @@
     cobaFoto("images/foto/tentang", function (src) {
       const im = document.getElementById("foto-tentang");
       im.src = src; im.alt = "Foto tim Geda Gedi";
-    });
-    tim.querySelectorAll(".avatar").forEach(function (av, i) {
-      cobaFoto("images/tim/anggota-" + (i + 1), function (src) {
-        const im = new Image();
-        im.src = src; im.alt = anggota[i][0];
-        av.appendChild(im);
-      });
     });
 
     dialog.querySelector(".modal-close").addEventListener("click", function () { dialog.close(); });
